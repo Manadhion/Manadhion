@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, ich bin Benjamin 👋
 
-<!--
-**Manadhion/Manadhion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrie- und Instandhaltungsspezialist mit über 25 Jahren Erfahrung 
+in der industriellen Fertigung – aktuell auf dem Weg in die 
+Softwareentwicklung.
 
-Here are some ideas to get you started:
+### Was ich mitbringe
+- 🏭 SAP Key-User im Modul PM (Plant Maintenance) bei Schaeffler
+- 💻 Softwareentwicklung mit Java & Python
+- 🎓 B.Sc. Informatik an der DHAW (Abschluss 2026, Notenschnitt 1,9)
+- 🔗 Interesse an SAP-naher Entwicklung und Digitalisierung industrieller Prozesse
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hier findest du
+- 📚 Bewertete Studienarbeiten aus meinem Informatikstudium
+- 🔧 Eigene Projekte rund um Automatisierung und Softwareentwicklung
+
+### Kontakt
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Benjamin_Schneider-blue?logo=linkedin)](https://www.linkedin.com/in/benjaminschneider-69b066320)
